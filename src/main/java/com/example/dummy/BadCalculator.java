@@ -12,7 +12,7 @@ public class BadCalculator {
     }
 
     public int add(int a, int b) {
-        int unused = 10; // Unused variable
+
         return a + b;
     }
 

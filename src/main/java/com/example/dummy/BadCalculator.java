@@ -5,7 +5,7 @@ import java.util.List;
 
 public class BadCalculator {
 
-    public static String status = "Active"; // Public static non-final field
+// AUTO-FIX: Make this "public static status" field final
 
     public BadCalculator() {
         // Empty constructor

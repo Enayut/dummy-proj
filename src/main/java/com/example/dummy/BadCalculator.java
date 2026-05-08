@@ -1,6 +1,6 @@
 package com.example.dummy;
 
-import java.util.ArrayList;
+// AUTO-FIX: Remove this unused import 'java.util.ArrayList'.
 import java.util.List;
 
 public class BadCalculator {
